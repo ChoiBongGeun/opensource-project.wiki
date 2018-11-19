@@ -1,3 +1,3 @@
 # committers : 128
 
-link: https://github.com/kuba--/zip
+link : https://github.com/kuba--/zip
