@@ -4,7 +4,7 @@
 
 **Getting Started**
 
-*[Project title and short description](https://github.com/passerby14/opensource-project/wiki/Project-title-and-short-description)*
-*[Project popularity](https://github.com/passerby14/opensource-project/wiki/Project-popularity:-number-of-committers-or-number-of-forks.)*
-*[Project difficulty](https://github.com/passerby14/opensource-project/wiki/Project-difficulty:-number-of-source-code-lines-and-what-the-original-project-does)*
-*[Contribution and Plan](https://github.com/passerby14/opensource-project/wiki/Your-contribution-and-plan)*
+* [Project title and short description](https://github.com/passerby14/opensource-project/wiki/Project-title-and-short-description)
+* [Project popularity](https://github.com/passerby14/opensource-project/wiki/Project-popularity:-number-of-committers-or-number-of-forks.)
+* [Project difficulty](https://github.com/passerby14/opensource-project/wiki/Project-difficulty:-number-of-source-code-lines-and-what-the-original-project-does)
+* [Contribution and Plan](https://github.com/passerby14/opensource-project/wiki/Your-contribution-and-plan)
