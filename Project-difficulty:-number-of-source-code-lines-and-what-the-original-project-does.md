@@ -1,3 +1,3 @@
-Original project codes : 921
+Original project codes : 170
 
-Create a new zip archive and extract it into zip folders and memory.
+Create a new gz archive and extract it into gz folders and memory.
