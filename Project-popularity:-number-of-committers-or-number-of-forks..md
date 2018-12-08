@@ -1,3 +1,3 @@
-committers : 170
+committers : 419
 
 link : https://github.com/madler/zlib
