@@ -33,15 +33,11 @@
             fclose(DeCodCreateFile);
                 printf("\n종료합니다\n");
                 break;
-    }
 
 * Remove directory
-    if((dir_ptr = opendir(path)) == NULL) {
-		return unlink(path);
-    }
     while((file = readdir(dir_ptr)) != NULL) {
         if(strcmp(file->d_name, ".") == 0 || strcmp(file->d_name, "..") == 0) {
-             continue;
+            continue;
         }
          sprintf(filename, "%s/%s", path, file->d_name);
         if(lstat(filename, &buf) == -1) {
