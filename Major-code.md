@@ -20,7 +20,7 @@
 
 * Decryption
     for(;;){
-         DeCodFileCreate=fopen(DeType,"rb");
+    DeCodFileCreate=fopen(DeType,"rb");
              FILE * DeCodCreateFile;
            
               DeCodCreateFile=fopen(DeCodNameType,"wb");
