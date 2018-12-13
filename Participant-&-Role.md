@@ -7,4 +7,4 @@
 * Compressed the selected Directory and then deleted the original Directory.
 
 지준형
-* Join the last meeting and retrieve resources.
+* Join the meeting and retrieve resources.
