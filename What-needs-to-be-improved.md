@@ -1,1 +1,2 @@
-* Add more secure AES encryption
+* Taking multiple options at once.
+* Add more secure AES encryption.
