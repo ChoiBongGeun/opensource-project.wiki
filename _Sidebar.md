@@ -14,6 +14,8 @@
 * [Participant & Role](https://github.com/passerby14/opensource-project/wiki/Participant-&-Role)
 * [Major code](https://github.com/passerby14/opensource-project/wiki/Major-code)
 * [Execution Video](https://github.com/passerby14/opensource-project/wiki/Execution-Video)
+* [What needs to be improved](https://github.com/passerby14/opensource-project/wiki/What-needs-to-be-improved)
+
 
 
 
