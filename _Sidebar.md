@@ -9,6 +9,8 @@
 * [Project difficulty](https://github.com/passerby14/opensource-project/wiki/Project-difficulty:-number-of-source-code-lines-and-what-the-original-project-does)
 * [Contribution and Plan](https://github.com/passerby14/opensource-project/wiki/Your-contribution-and-plan)
 
+**while working**
+
 **Project Presentation**
 * [Main function](https://github.com/passerby14/opensource-project/wiki/Main-function)
 * [Participant & Role](https://github.com/passerby14/opensource-project/wiki/Participant-&-Role)
