@@ -20,21 +20,20 @@
 
 * Decryption
 
-             for(;;){
-             DeCodFileCreate=fopen(DeType,"rb");
-             FILE * DeCodCreateFile;
-           
-             DeCodCreateFile=fopen(DeCodNameType,"wb");
-             while ((File = fgetc(DeCodFileCreate)) != EOF )
-            {
-                File^=13;
-                printf(",");
-                fputc(File, DeCodCreateFile);
-            }
-            fclose(DeCodCreateFile);
-                printf("\n종료합니다\n");
-                break;
-
+       else if(du){
+           fin = fopen(argv[3], "r");
+           fout = fopen(argv[4], "w");
+           pid_t pid;
+           pid = fork();
+           if (pid ==0){
+           FileDecoding(argv[2],argv[3]); 
+           }
+            else{
+                waitpid(pid,NULL,0);
+                do_decompress();
+	        remove(argv[3]);
+            }   
+        }
 * Remove directory
 
         while((file = readdir(dir_ptr)) != NULL) {
