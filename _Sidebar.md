@@ -10,6 +10,7 @@
 * [Contribution and Plan](https://github.com/passerby14/opensource-project/wiki/Your-contribution-and-plan)
 
 **while working**
+* [Source of code](https://github.com/passerby14/opensource-project/wiki/Source-of-code)
 
 **Project Presentation**
 * [Main function](https://github.com/passerby14/opensource-project/wiki/Main-function)
